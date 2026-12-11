@@ -1,0 +1,10 @@
+# Only the dashboard wireframe is tracked. Other working files stay local.
+node_modules/
+.DS_Store
+*.pdf
+*.mp3
+*.wav
+payload-samples/
+product-page.html
+Order Payload by Status.html
+.claude/settings.local.json

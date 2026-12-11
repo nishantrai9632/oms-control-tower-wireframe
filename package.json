@@ -1,0 +1,9 @@
+{
+  "name": "oms-control-tower-wireframe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OMS Control Tower dashboard wireframe (HTML + Tailwind + JS, mock data)",
+  "scripts": {
+    "dev": "npx --yes serve@14.2.4 . -l 3000"
+  }
+}
